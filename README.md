@@ -1,5 +1,8 @@
 # OpsBridge — Multi-Tenant AI Operations & Integration Workbench
 
+[![OpsBridge CI](https://github.com/farasashraf/OpsBridge/actions/workflows/ci.yml/badge.svg)](https://github.com/farasashraf/OpsBridge/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 **OpsBridge** is a Forward Deployed Engineering (FDE) platform that ingests unstructured operational inputs (emails, PDFs, webhooks), extracts strict Pydantic-validated intent, reconciles against live client ERP/PMS state, retrieves SOP policy citations via vector RAG, gates risky mutations behind a Human-in-the-Loop (HITL) approval queue, and benchmarks reliability with a 32-case automated evaluation suite.
 
 ---
@@ -68,3 +71,10 @@ npm run dev
 cd backend
 .\.venv\Scripts\pytest.exe tests -v
 ```
+
+---
+
+## Contributing & Security
+- See [CONTRIBUTING.md](CONTRIBUTING.md) for local setup, testing commands, and pull request guidelines.
+- See [SECURITY.md](SECURITY.md) to privately report security vulnerabilities.
+- See [CHANGELOG.md](CHANGELOG.md) for release notes and version history.
