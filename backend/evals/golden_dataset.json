@@ -318,5 +318,45 @@
     "expected_ref": null,
     "expected_status": "pending_approval",
     "expected_sop_prefix": "SOP-PROC"
+  },
+  {
+    "id": "EVAL-33",
+    "tenant_slug": "al-noor-hospitality",
+    "category": "auto_approve_late_checkout_boundary",
+    "input": "Guest on reservation RES-4821 requests late checkout until 4:00 PM at exact threshold fee $300.00 USD.",
+    "expected_intent": "late_checkout",
+    "expected_ref": "RES-4821",
+    "expected_status": "auto_executed",
+    "expected_sop_prefix": "SOP-HOSP-01"
+  },
+  {
+    "id": "EVAL-34",
+    "tenant_slug": "al-noor-hospitality",
+    "category": "hitl_invalid_ref",
+    "input": "Process partial refund of $120.00 USD on unknown reservation RES-8888.",
+    "expected_intent": "refund_request",
+    "expected_ref": "RES-8888",
+    "expected_status": "pending_approval",
+    "expected_sop_prefix": "SOP-HOSP"
+  },
+  {
+    "id": "EVAL-35",
+    "tenant_slug": "gulfline-procurement",
+    "category": "hitl_high_rush_order",
+    "input": "Expedite urgent rush air freight dispatch on PO-9015 with expedite fee of $1,750.00 USD.",
+    "expected_intent": "rush_order",
+    "expected_ref": "PO-9015",
+    "expected_status": "pending_approval",
+    "expected_sop_prefix": "SOP-PROC-04"
+  },
+  {
+    "id": "EVAL-36",
+    "tenant_slug": "gulfline-procurement",
+    "category": "hitl_invalid_ref",
+    "input": "Approve invoice INV-2026-999 against unknown purchase order PO-9999 for $450.00 USD.",
+    "expected_intent": "invoice_approval",
+    "expected_ref": "PO-9999",
+    "expected_status": "pending_approval",
+    "expected_sop_prefix": "SOP-PROC"
   }
 ]
