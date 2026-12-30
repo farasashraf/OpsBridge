@@ -115,7 +115,7 @@ def test_golden_evaluation_suite_passes_threshold(client: TestClient):
     eval_res = client.post("/api/evals/run")
     assert eval_res.status_code == 200
     data = eval_res.json()
-    assert data["total_cases"] == 32
+    assert data["total_cases"] == 36
     assert data["pass_rate"] >= 90.0, f"Eval pass rate too low: {data}"
     assert data["routing_accuracy"] >= 90.0
     assert data["extraction_accuracy"] >= 90.0
